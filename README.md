@@ -43,7 +43,7 @@ Designed, built, and delivered a real-time Face Recognition employee login syste
 <table>
 <tr>
 <td width="50%"><img src="assets/projects/edu-slm.png" alt="Edu-SLM RAG distillation and LoRA pipeline card"/><p align="center"><sub><b>Edu-SLM · Best Paper Award (IEEE ICACCM 2026)</b></sub></p></td>
-<td width="50%"><img src="assets/projects/stockit.png" alt="Stockit agentic self-verifying stock analysis card"/><p align="center"><sub><b>Stockit · Agentic AI Stock Platform (In Progress)</b></sub></p></td>
+<td width="50%"><img src="assets/projects/stockit.png" alt="Stockit agentic self-verifying stock analysis card"/><p align="center"><sub><b>Stockit · Agentic AI Stock Platform </b></sub></p></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/ArunangshuBorthakur/Mental-Health.-Analysis-via-Emotion-Detection"><img src="assets/projects/mental-health.png" alt="Mental Health Analysis via Emotion Detection card"/></a><p align="center"><sub><b>Mental Health Analysis via Emotion Detection</b></sub></p></td>
