@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="assets/profile.jpg" width="360" alt="Arunangshu Borthakur seated on a rocky Himalayan peak"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png"/>
+  <img src="assets/header-light.png" width="100%" alt="Arunangshu Borthakur profile banner"/>
+</picture>
 
 <h1 align="center">Arunangshu Borthakur</h1>
 
