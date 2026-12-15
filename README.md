@@ -10,7 +10,7 @@
 
 <p align="center">
 <img src="https://shieldcn.dev/badge/Open%20to%20work-2f5fe0.svg?size=lg" alt="Open to work"/>
-<img src="https://shieldcn.dev/badge/Dehradun%20%C2%B7%20PAN%20India.svg?variant=secondary&size=lg" alt="Dehradun, Open to PAN India"/>
+<img src="https://shieldcn.dev/badge/Assam,India%20%C2%B7%20PAN%20India.svg?variant=secondary&size=lg" alt="Assam, Open to PAN India"/>
 </p>
 
 <p align="center">
